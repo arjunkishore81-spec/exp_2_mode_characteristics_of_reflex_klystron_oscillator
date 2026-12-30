@@ -67,7 +67,7 @@ As the bunches pass back through the resonator grids they interact with the gap 
 12. Read the frequency directly on the frequency meter, between the two horizontal fine marks.
 13. Change the repeller voltage and read the power and frequency for each repeller voltage.
 
-
+## observation 
 <img width="1600" height="1325" alt="image" src="https://github.com/user-attachments/assets/b1babf37-c14e-417c-a147-cbd339481f92" />
 
 
